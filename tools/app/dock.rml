@@ -1,0 +1,8 @@
+<Rive version="1" kind="fragment">
+    <!-- Only in the app. Rive draws its own Dock icon while a project is open,
+         unless the project names an artboard to draw instead. -->
+    <Artboard clip="true" width="512" height="512" name="Dock Icon" id="0:900">
+        <Image assetId="0:901" x="256" y="256" name="Icon" id="0:902"/>
+    </Artboard>
+    <ImageAsset file="dock.png" name="dock" id="0:901"/>
+</Rive>

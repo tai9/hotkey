@@ -1,0 +1,857 @@
+<Rive version="1" kind="fragment">
+    <Artboard defaultStateMachineId="0:7" viewModelId="0:40" viewModelInstanceId="0:39" styleId="0:5" clip="true" width="1280" height="800" name="Hotkey" id="0:2">
+        <LayoutComponentStyle layoutTypeValue="stack" name="Artboard Style" id="0:5"/>
+        <Fill name="Background"><SolidColor colorValue="FF0A0E27" name="Color"/></Fill>
+
+        <!-- Opened from the title: statistics, then the words of the pack. -->
+        <LayoutComponent clip="false" opacity="0" styleId="0:553" name="Pages" id="0:552">
+            <DataBindContext sourcePathIds="0:40-0:616" propertyKey="18"/>
+            <LayoutComponentStyle layoutTypeValue="stack" layoutWidthScaleType="fill" layoutHeightScaleType="fill" name="Pages Style" id="0:553"/>
+            <Fill name="Fill"><SolidColor colorValue="FC0A0E27" name="C"/></Fill>
+                <LayoutComponent clip="false" opacity="0" styleId="0:536" name="Statistics" id="0:535">
+                    <DataBindContext sourcePathIds="0:40-0:617" propertyKey="18"/>
+                    <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" paddingLeft="24" paddingRight="24" paddingTop="26" layoutWidthScaleType="fill" layoutHeightScaleType="fill" gapVertical="24" name="Statistics Style" id="0:536"/>
+                    <Text wrapValue="noWrap" name="Pack">
+                        <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                        <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:532">
+                            <DataBindContext sourcePathIds="0:40-0:76" propertyKey="274"/>
+                            <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                            <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:532" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:59" propertyKey="268"/></TextValueRun>
+                    </Text>
+                    <LayoutComponent clip="false" styleId="0:699" name="Totals Row" id="0:698">
+                        <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="topCenter" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Totals Row Style" id="0:699"/>
+                    <LayoutComponent clip="false" styleId="0:521" name="Totals" id="0:520">
+                        <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="topCenter" layoutWidthScaleType="fill" layoutHeightScaleType="hug" maxWidth="980" maxWidthUnitsValue="points" name="Totals Style" id="0:521"/>
+                        <LayoutComponent clip="false" styleId="0:503" name="Rounds" id="0:502">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Rounds Style" id="0:503"/>
+                            <Text wrapValue="noWrap" name="Rounds Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:500">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:500" text="Rounds" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Rounds Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:501">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:501" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:604" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                        <LayoutComponent clip="false" styleId="0:507" name="Typed" id="0:506">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Typed Style" id="0:507"/>
+                            <Text wrapValue="noWrap" name="Typed Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:504">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:504" text="Typed" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Typed Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:505">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:505" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:605" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                        <LayoutComponent clip="false" styleId="0:511" name="Time" id="0:510">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Time Style" id="0:511"/>
+                            <Text wrapValue="noWrap" name="Time Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:508">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:508" text="Time" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Time Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:509">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:509" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:606" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                        <LayoutComponent clip="false" styleId="0:515" name="Best WPM" id="0:514">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Best WPM Style" id="0:515"/>
+                            <Text wrapValue="noWrap" name="Best WPM Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:512">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:512" text="Best WPM" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Best WPM Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:513">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:513" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:607" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                        <LayoutComponent clip="false" styleId="0:519" name="Days in a row" id="0:518">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Days in a row Style" id="0:519"/>
+                            <Text wrapValue="noWrap" name="Days in a row Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:516">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:516" text="Days in a row" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Days in a row Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:517">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:517" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:608" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                    </LayoutComponent>
+                    </LayoutComponent>
+                    <LayoutComponent clip="false" styleId="0:531" name="Columns" id="0:530">
+                        <LayoutComponentStyle flexDirectionValue="row" flexWrapValue="wrap" layoutAlignmentType="topCenter" gapHorizontal="72" gapVertical="20" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Columns Style" id="0:531"/>
+                        <LayoutComponent clip="false" styleId="0:525" name="Board" id="0:524">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topLeft" gapVertical="6" layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Board Style" id="0:525"/>
+                            <Text wrapValue="noWrap" name="Board Title">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:522">
+                                    <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:522" text="Best rounds" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Board Lines">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:523">
+                                    <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFE3E5EA" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:523" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:609" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                        <LayoutComponent clip="false" styleId="0:529" name="Practise" id="0:528">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topLeft" gapVertical="6" layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Practise Style" id="0:529"/>
+                            <Text wrapValue="noWrap" name="Practise Title">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:526">
+                                    <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:526" text="To practise" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Practise Lines">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:527">
+                                    <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFE3E5EA" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:527" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:610" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                    </LayoutComponent>
+                    <Text wrapValue="noWrap" name="Keys">
+                        <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                        <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:533">
+                            <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                            <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                            <Fill name="Fill"><SolidColor colorValue="FF5C97FF" name="C"/></Fill>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:533" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:611" propertyKey="268"/></TextValueRun>
+                    </Text>
+                    <Text wrapValue="noWrap" name="Stats Hint">
+                        <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                        <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:534">
+                            <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                            <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                            <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:534" text="← →  pack      ↓  words      ESC  back" name="Run"/>
+                    </Text>
+                </LayoutComponent>
+                <LayoutComponent clip="false" opacity="0" styleId="0:551" name="Words" id="0:550">
+                    <DataBindContext sourcePathIds="0:40-0:618" propertyKey="18"/>
+                    <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" paddingLeft="24" paddingRight="24" paddingTop="26" layoutWidthScaleType="fill" layoutHeightScaleType="fill" gapVertical="10" name="Words Style" id="0:551"/>
+                    <Text wrapValue="noWrap" name="Pack">
+                        <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                        <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:547">
+                            <DataBindContext sourcePathIds="0:40-0:76" propertyKey="274"/>
+                            <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                            <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:547" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:59" propertyKey="268"/></TextValueRun>
+                    </Text>
+                    <Text wrapValue="noWrap" name="Count">
+                        <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                        <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:548">
+                            <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                            <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                            <Fill name="Fill"><SolidColor colorValue="FF5C97FF" name="C"/></Fill>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:548" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:612" propertyKey="268"/></TextValueRun>
+                    </Text>
+                <LayoutComponent clip="false" styleId="0:546" name="Word Row" id="0:545">
+                    <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="topCenter" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Word Row Style" id="0:546"/>
+                    <LayoutComponent clip="false" styleId="0:544" name="Word Lists" id="0:543">
+                        <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="6" layoutWidthScaleType="fill" layoutHeightScaleType="hug" maxWidth="980" maxWidthUnitsValue="points" name="Word Lists Style" id="0:544"/>
+                        <Text wrapValue="noWrap" name="Clean">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:537">
+                                <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:537" text="Clean" name="Run"/>
+                        </Text>
+                        <Text wrapValue="wrap" alignValue="center" name="Clean Words">
+                            <LayoutParticipant layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:538">
+                                <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:538" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:613" propertyKey="268"/></TextValueRun>
+                        </Text>
+                        <Text wrapValue="noWrap" name="Missed at least once">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:539">
+                                <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:539" text="Missed at least once" name="Run"/>
+                        </Text>
+                        <Text wrapValue="wrap" alignValue="center" name="Missed at least once Words">
+                            <LayoutParticipant layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:540">
+                                <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:540" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:614" propertyKey="268"/></TextValueRun>
+                        </Text>
+                        <Text wrapValue="noWrap" name="Still to come">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:541">
+                                <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FF7F86A0" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:541" text="Still to come" name="Run"/>
+                        </Text>
+                        <Text wrapValue="wrap" alignValue="center" name="Still to come Words">
+                            <LayoutParticipant layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:542">
+                                <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FF7F86A0" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:542" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:615" propertyKey="268"/></TextValueRun>
+                        </Text>
+                    </LayoutComponent>
+                </LayoutComponent>
+                    <Text wrapValue="noWrap" name="Words Hint">
+                        <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                        <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:549">
+                            <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                            <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                            <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                        </TextStylePaint>
+                        <TextValueRun styleId="0:549" text="← →  pack      ↓  title      ESC  back" name="Run"/>
+                    </Text>
+                </LayoutComponent>
+        </LayoutComponent>
+
+        <!-- HUD: painted over the stage. main.luau keeps the 3D scene below the
+             stats and the words to come (resize in that file). -->
+        <LayoutComponent clip="false" styleId="0:101" name="HUD" id="0:100">
+            <LayoutComponentStyle flexDirectionValue="column" layoutWidthScaleType="fill" layoutHeightScaleType="fill" name="HUD Style" id="0:101"/>
+
+            <LayoutComponent clip="false" height="46" styleId="0:103" name="Upper" id="0:102">
+                <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" layoutWidthScaleType="fill" layoutHeightScaleType="fixed" heightUnitsValue="percent" paddingLeft="16" paddingRight="16" paddingTop="18" gapVertical="8" name="Upper Style" id="0:103"/>
+
+                <!-- A row, so the capped-width stats stay centred on wide windows. -->
+                <LayoutComponent clip="false" styleId="0:109" name="Header" id="0:108">
+                <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="topCenter" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Header Style" id="0:109"/>
+                <LayoutComponent clip="false" opacity="0" styleId="0:105" name="Stats" id="0:104">
+                    <DataBindContext sourcePathIds="0:40-0:71" propertyKey="18"/>
+                    <LayoutComponentStyle flexDirectionValue="column" gapVertical="12" layoutWidthScaleType="fill" layoutHeightScaleType="hug" maxWidth="980" maxWidthUnitsValue="points" name="Stats Style" id="0:105"/>
+
+                    <LayoutComponent clip="false" styleId="0:107" name="Stat Row" id="0:106">
+                        <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="center" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Stat Row Style" id="0:107"/>
+
+                        <LayoutComponent clip="false" styleId="0:111" name="Score" id="0:110">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Score Style" id="0:111"/>
+                            <Text wrapValue="noWrap" name="Score Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:112">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:112" text="Score" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Score Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="27" fontAssetId="0:30" name="Style" id="0:113">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:113" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:41" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+
+                        <LayoutComponent clip="false" styleId="0:121" name="Combo" id="0:120">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Combo Style" id="0:121"/>
+                            <ComponentOrigin originX="0.5" originY="0.5" name="Origin"/>
+                            <DataBindContext sourcePathIds="0:40-0:75" propertyKey="16"/>
+                            <DataBindContext sourcePathIds="0:40-0:75" propertyKey="17"/>
+                            <Text wrapValue="noWrap" name="Combo Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:122">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:122" text="Combo" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Combo Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="27" fontAssetId="0:30" name="Style" id="0:123">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:123" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:42" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+
+                        <LayoutComponent clip="false" styleId="0:131" name="Time" id="0:130">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Time Style" id="0:131"/>
+                            <Text wrapValue="noWrap" name="Time Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:132">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:132" text="Seconds" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Time Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="27" fontAssetId="0:30" name="Style" id="0:133">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF5C97FF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:133" text="60" name="Run"><DataBindContext sourcePathIds="0:40-0:45" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+
+                        <LayoutComponent clip="false" styleId="0:141" name="Speed" id="0:140">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Speed Style" id="0:141"/>
+                            <Text wrapValue="noWrap" name="Speed Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:142">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:142" text="WPM" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Speed Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="27" fontAssetId="0:30" name="Style" id="0:143">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:143" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:43" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+
+                        <LayoutComponent clip="false" styleId="0:151" name="Accuracy" id="0:150">
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Accuracy Style" id="0:151"/>
+                            <Text wrapValue="noWrap" name="Accuracy Label">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:152">
+                                    <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:152" text="Accuracy" name="Run"/>
+                            </Text>
+                            <Text wrapValue="noWrap" name="Accuracy Value">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="27" fontAssetId="0:30" name="Style" id="0:153">
+                                    <DataBindContext sourcePathIds="0:40-0:78" propertyKey="274"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:153" text="100%" name="Run"><DataBindContext sourcePathIds="0:40-0:44" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                    </LayoutComponent>
+
+                    <LayoutComponent clip="true" height="4" styleId="0:161" name="Time Track" id="0:160">
+                        <LayoutComponentStyle layoutWidthScaleType="fill" layoutHeightScaleType="fixed" name="Time Track Style" id="0:161"/>
+                        <Fill name="Fill"><SolidColor colorValue="FF252A40" name="C"/></Fill>
+                        <LayoutComponent clip="false" styleId="0:163" name="Time Bar" id="0:162">
+                            <DataBindContext sourcePathIds="0:40-0:73" propertyKey="16"/>
+                            <LayoutComponentStyle layoutWidthScaleType="fill" layoutHeightScaleType="fill" name="Time Bar Style" id="0:163"/>
+                            <Fill name="Fill"><SolidColor colorValue="FF5C97FF" name="C"/></Fill>
+                        </LayoutComponent>
+                    </LayoutComponent>
+                </LayoutComponent>
+
+                </LayoutComponent>
+
+                <!-- One cell, three faces: title, words to come, results. The word
+                     being typed is 3D and lives in the stage (letters.luau). -->
+                <LayoutComponent clip="false" styleId="0:171" name="Center" id="0:170">
+                    <LayoutComponentStyle layoutTypeValue="stack" layoutAlignmentType="center" layoutWidthScaleType="fill" layoutHeightScaleType="fill" name="Center Style" id="0:171"/>
+
+                    <LayoutComponent clip="false" opacity="1" styleId="0:201" name="Title" id="0:200">
+                        <DataBindContext sourcePathIds="0:40-0:70" propertyKey="18"/>
+                        <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="hug" layoutHeightScaleType="fill" name="Title Style" id="0:201"/>
+                        <Text wrapValue="noWrap" name="Pack Title">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="28" fontAssetId="0:30" name="Style" id="0:204">
+                                <DataBindContext sourcePathIds="0:40-0:76" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:204" text="‹   Arcade   ›" name="Run"><DataBindContext sourcePathIds="0:40-0:59" propertyKey="268"/></TextValueRun>
+                        </Text>
+                        <Text wrapValue="noWrap" name="Pack About">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:206">
+                                <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFB4B8C6" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:206" text="make, do, take, have, get" name="Run"><DataBindContext sourcePathIds="0:40-0:60" propertyKey="268"/></TextValueRun>
+                        </Text>
+                        <Text wrapValue="noWrap" name="Start Prompt">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:205">
+                                <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FF5C97FF" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:205" text="Press SPACE to start" name="Run"/>
+                        </Text>
+                    </LayoutComponent>
+
+                    <LayoutComponent clip="false" opacity="0" styleId="0:221" name="Word Queue" id="0:220">
+                        <DataBindContext sourcePathIds="0:40-0:71" propertyKey="18"/>
+                        <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" layoutWidthScaleType="hug" layoutHeightScaleType="fill" name="Word Style" id="0:221"/>
+                        <LayoutComponent clip="false" opacity="1" styleId="0:261" name="Queue" id="0:260">
+                            <DataBindContext sourcePathIds="0:40-0:85" propertyKey="18"/>
+                            <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" gapVertical="2" layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Queue Style" id="0:261"/>
+                            <!-- How far through the milestone. -->
+                            <LayoutComponent clip="false" opacity="1" styleId="0:263" name="Goal" id="0:262">
+                                <DataBindContext sourcePathIds="0:40-0:82" propertyKey="18"/>
+                                <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="center" gapHorizontal="10" layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Goal Style" id="0:263"/>
+                                <Text wrapValue="noWrap" name="Goal Title">
+                                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                    <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:264">
+                                        <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                        <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                        <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                                    </TextStylePaint>
+                                    <TextValueRun styleId="0:264" text="Make" name="Run"><DataBindContext sourcePathIds="0:40-0:61" propertyKey="268"/></TextValueRun>
+                                </Text>
+                                <LayoutComponent clip="true" width="132" height="8" styleId="0:266" name="Goal Track" id="0:265">
+                                    <LayoutComponentStyle layoutWidthScaleType="fixed" layoutHeightScaleType="fixed" linkCornerRadius="true" cornerRadiusTL="4" name="Goal Track Style" id="0:266"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FF3B456E" name="C"/></Fill>
+                                    <LayoutComponent clip="false" styleId="0:268" name="Goal Bar" id="0:267">
+                                        <DataBindContext sourcePathIds="0:40-0:81" propertyKey="16"/>
+                                        <LayoutComponentStyle layoutWidthScaleType="fill" layoutHeightScaleType="fill" name="Goal Bar Style" id="0:268"/>
+                                        <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                                    </LayoutComponent>
+                                </LayoutComponent>
+                                <Text wrapValue="noWrap" name="Goal Count">
+                                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                    <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:269">
+                                        <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                        <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                        <Fill name="Fill"><SolidColor colorValue="FFE3E5EA" name="C"/></Fill>
+                                    </TextStylePaint>
+                                    <TextValueRun styleId="0:269" text="0/12" name="Run"><DataBindContext sourcePathIds="0:40-0:62" propertyKey="268"/></TextValueRun>
+                                </Text>
+                            </LayoutComponent>
+                            <Text wrapValue="noWrap" name="Next">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="18" letterSpacing="1" fontAssetId="0:30" name="Style" id="0:227">
+                                    <DataBindContext sourcePathIds="0:40-0:76" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFE3E5EA" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:227" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:49" propertyKey="268"/></TextValueRun>
+                            </Text>
+                        </LayoutComponent>
+                    </LayoutComponent>
+
+                    <LayoutComponent clip="false" opacity="0" styleId="0:271" name="Reward" id="0:270">
+                        <DataBindContext sourcePathIds="0:40-0:83" propertyKey="18"/>
+                        <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="topCenter" layoutWidthScaleType="hug" layoutHeightScaleType="fill" name="Reward Style" id="0:271"/>
+                        <Text wrapValue="noWrap" name="Reward Title">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="48" fontAssetId="0:30" name="Style" id="0:272">
+                                <DataBindContext sourcePathIds="0:40-0:84" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="800" name="Weight"/>
+                                <Stroke thickness="9" join="round" name="Outline"><SolidColor colorValue="FF0A0E27" name="Ink"/></Stroke>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:272" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:63" propertyKey="268"/></TextValueRun>
+                        </Text>
+                        <Text wrapValue="noWrap" name="Reward Line">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:273">
+                                <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                <Stroke thickness="6" join="round" name="Outline"><SolidColor colorValue="FF0A0E27" name="Ink"/></Stroke>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:273" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:64" propertyKey="268"/></TextValueRun>
+                        </Text>
+                    </LayoutComponent>
+
+                    <LayoutComponent clip="false" opacity="0" styleId="0:241" name="Results" id="0:240">
+                        <DataBindContext sourcePathIds="0:40-0:72" propertyKey="18"/>
+                        <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="center" gapVertical="8" layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Results Style" id="0:241"/>
+                        <LayoutComponent clip="false" styleId="0:243" name="Rank Row" id="0:242">
+                            <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="center" gapHorizontal="20" layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Rank Row Style" id="0:243"/>
+                            <Text wrapValue="noWrap" name="Rank">
+                                <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                <TextStylePaint fontSize="150" fontAssetId="0:30" name="Style" id="0:244">
+                                    <DataBindContext sourcePathIds="0:40-0:77" propertyKey="274"/>
+                                    <TextStyleAxis tag="2003265652" axisValue="800" name="Weight"/>
+                                    <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                                </TextStylePaint>
+                                <TextValueRun styleId="0:244" text="S" name="Run"><DataBindContext sourcePathIds="0:40-0:50" propertyKey="268"/></TextValueRun>
+                            </Text>
+                            <LayoutComponent clip="false" styleId="0:246" name="Headline" id="0:245">
+                                <LayoutComponentStyle flexDirectionValue="column" layoutAlignmentType="centerLeft" gapVertical="2" layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Headline Style" id="0:246"/>
+                                <Text wrapValue="noWrap" name="Result Score">
+                                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                    <TextStylePaint fontSize="54" fontAssetId="0:30" name="Style" id="0:247">
+                                        <DataBindContext sourcePathIds="0:40-0:77" propertyKey="274" converterId="0:90"/>
+                                        <TextStyleAxis tag="2003265652" axisValue="800" name="Weight"/>
+                                        <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                                    </TextStylePaint>
+                                    <TextValueRun styleId="0:247" text="0" name="Run"><DataBindContext sourcePathIds="0:40-0:51" propertyKey="268"/></TextValueRun>
+                                </Text>
+                                <Text wrapValue="noWrap" name="Best">
+                                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                                    <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:248">
+                                        <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                        <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                        <Fill name="Fill"><SolidColor colorValue="FFE3E5EA" name="C"/></Fill>
+                                    </TextStylePaint>
+                                    <TextValueRun styleId="0:248" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:55" propertyKey="268"/></TextValueRun>
+                                </Text>
+                            </LayoutComponent>
+                        </LayoutComponent>
+                        <!-- Wraps to a second line when the window is too narrow for one. -->
+                        <Text wrapValue="wrap" alignValue="center" name="Breakdown">
+                            <LayoutParticipant layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Number" id="0:251">
+                                <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="800" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Unit" id="0:252">
+                                <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:251" text="0" name="Wpm"><DataBindContext sourcePathIds="0:40-0:52" propertyKey="268"/></TextValueRun>
+                            <TextValueRun styleId="0:252" text=" WPM     " name="Wpm Unit"/>
+                            <TextValueRun styleId="0:251" text="0%" name="Acc"><DataBindContext sourcePathIds="0:40-0:53" propertyKey="268"/></TextValueRun>
+                            <TextValueRun styleId="0:252" text=" accuracy     " name="Acc Unit"/>
+                            <TextValueRun styleId="0:251" text="0" name="Max"><DataBindContext sourcePathIds="0:40-0:54" propertyKey="268"/></TextValueRun>
+                            <TextValueRun styleId="0:252" text=" best combo" name="Max Unit"/>
+                        </Text>
+                        <Text wrapValue="wrap" alignValue="center" name="Slips">
+                            <LayoutParticipant layoutWidthScaleType="fill" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:555">
+                                <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:555" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:603" propertyKey="268"/></TextValueRun>
+                        </Text>
+                        <Text wrapValue="noWrap" name="Again Prompt">
+                            <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                            <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:253">
+                                <DataBindContext sourcePathIds="0:40-0:80" propertyKey="274"/>
+                                <TextStyleAxis tag="2003265652" axisValue="700" name="Weight"/>
+                                <Fill name="Fill"><SolidColor colorValue="FFFFFFFF" name="C"/></Fill>
+                            </TextStylePaint>
+                            <TextValueRun styleId="0:253" text="Press SPACE to go again" name="Run"><DataBindContext sourcePathIds="0:40-0:65" propertyKey="268"/></TextValueRun>
+                        </Text>
+                    </LayoutComponent>
+                </LayoutComponent>
+            </LayoutComponent>
+
+            <LayoutComponent clip="false" styleId="0:301" opacity="0" name="Lower" id="0:300">
+                <DataBindContext sourcePathIds="0:40-0:619" propertyKey="18"/>
+                <LayoutComponentStyle flexDirectionValue="row" layoutAlignmentType="bottomCenter" gapHorizontal="28" layoutWidthScaleType="fill" layoutHeightScaleType="fill" paddingBottom="10" name="Lower Style" id="0:301"/>
+                <Text wrapValue="noWrap" name="Calm Hint">
+                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                    <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:302">
+                        <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                        <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                        <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:302" text="TAB  calm mode" name="Run"><DataBindContext sourcePathIds="0:40-0:56" propertyKey="268"/></TextValueRun>
+                </Text>
+                <Text wrapValue="noWrap" name="Sound Hint">
+                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                    <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:304">
+                        <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                        <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                        <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:304" text="0  sound off" name="Run"><DataBindContext sourcePathIds="0:40-0:58" propertyKey="268"/></TextValueRun>
+                </Text>
+                <Text wrapValue="noWrap" name="Quit Hint">
+                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                    <TextStylePaint fontSize="12" fontAssetId="0:30" name="Style" id="0:303">
+                        <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                        <TextStyleAxis tag="2003265652" axisValue="500" name="Weight"/>
+                        <Fill name="Fill"><SolidColor colorValue="FF9CA0AD" name="C"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:303" text="ESC  title screen" name="Run"><DataBindContext sourcePathIds="0:40-0:601" propertyKey="268"/></TextValueRun>
+                </Text>
+                <Text wrapValue="noWrap" name="Save Hint">
+                    <LayoutParticipant layoutWidthScaleType="hug" layoutHeightScaleType="hug" name="Layout"/>
+                    <TextStylePaint fontSize="18" fontAssetId="0:30" name="Style" id="0:554">
+                        <DataBindContext sourcePathIds="0:40-0:79" propertyKey="274"/>
+                        <TextStyleAxis tag="2003265652" axisValue="600" name="Weight"/>
+                        <Fill name="Fill"><SolidColor colorValue="FFFFD60A" name="C"/></Fill>
+                    </TextStylePaint>
+                    <TextValueRun styleId="0:554" text="" name="Run"><DataBindContext sourcePathIds="0:40-0:602" propertyKey="268"/></TextValueRun>
+                </Text>
+            </LayoutComponent>
+        </LayoutComponent>
+
+        <LayoutComponent clip="false" styleId="0:321" name="Stage" id="0:320">
+            <LayoutComponentStyle layoutWidthScaleType="fill" layoutHeightScaleType="fill" name="Stage Style" id="0:321"/>
+            <ScriptedLayout scriptAssetId="0:96" name="Game" id="0:322">
+                <FocusData/>
+            </ScriptedLayout>
+        </LayoutComponent>
+
+        <StateMachine name="Main" id="0:7">
+            <StateMachineLayer name="Layer 1" id="0:8">
+                <AnyState x="200" y="-120"/>
+                <ExitState x="400" y="-120"/>
+                <EntryState><StateTransition stateToId="0:12"/></EntryState>
+                <AnimationState x="200" animationId="0:6" id="0:12"/>
+            </StateMachineLayer>
+        </StateMachine>
+        <LinearAnimation duration="60" name="Idle" id="0:6"/>
+    </Artboard>
+
+    <ViewModel defaultInstanceId="0:39" name="Hud" id="0:40">
+        <ViewModelPropertyString name="score" id="0:41"/>
+        <ViewModelPropertyString name="combo" id="0:42"/>
+        <ViewModelPropertyString name="wpm" id="0:43"/>
+        <ViewModelPropertyString name="accuracy" id="0:44"/>
+        <ViewModelPropertyString name="time" id="0:45"/>
+        <ViewModelPropertyString name="typed" id="0:46"/>
+        <ViewModelPropertyString name="current" id="0:47"/>
+        <ViewModelPropertyString name="rest" id="0:48"/>
+        <ViewModelPropertyString name="next" id="0:49"/>
+        <ViewModelPropertyString name="rank" id="0:50"/>
+        <ViewModelPropertyString name="resultScore" id="0:51"/>
+        <ViewModelPropertyString name="resultWpm" id="0:52"/>
+        <ViewModelPropertyString name="resultAccuracy" id="0:53"/>
+        <ViewModelPropertyString name="resultCombo" id="0:54"/>
+        <ViewModelPropertyString name="bestLine" id="0:55"/>
+        <ViewModelPropertyString name="calmLabel" id="0:56"/>
+        <ViewModelPropertyString name="soundLabel" id="0:58"/>
+        <ViewModelPropertyString name="packTitle" id="0:59"/>
+        <ViewModelPropertyString name="packAbout" id="0:60"/>
+        <ViewModelPropertyString name="goalTitle" id="0:61"/>
+        <ViewModelPropertyString name="goalCount" id="0:62"/>
+        <ViewModelPropertyString name="rewardTitle" id="0:63"/>
+        <ViewModelPropertyString name="rewardLine" id="0:64"/>
+        <ViewModelPropertyString name="againLine" id="0:65"/>
+        <ViewModelPropertyString name="save" id="0:600"/>
+        <ViewModelPropertyString name="quitLabel" id="0:601"/>
+        <ViewModelPropertyString name="saveHint" id="0:602"/>
+        <ViewModelPropertyString name="slipLine" id="0:603"/>
+        <ViewModelPropertyString name="statRounds" id="0:604"/>
+        <ViewModelPropertyString name="statTyped" id="0:605"/>
+        <ViewModelPropertyString name="statTime" id="0:606"/>
+        <ViewModelPropertyString name="statWpm" id="0:607"/>
+        <ViewModelPropertyString name="statStreak" id="0:608"/>
+        <ViewModelPropertyString name="boardLines" id="0:609"/>
+        <ViewModelPropertyString name="hardLines" id="0:610"/>
+        <ViewModelPropertyString name="hardKeys" id="0:611"/>
+        <ViewModelPropertyString name="wordsCount" id="0:612"/>
+        <ViewModelPropertyString name="wordsClean" id="0:613"/>
+        <ViewModelPropertyString name="wordsMissed" id="0:614"/>
+        <ViewModelPropertyString name="wordsTodo" id="0:615"/>
+        <ViewModelPropertyNumber name="pagesAlpha" id="0:616"/>
+        <ViewModelPropertyNumber name="statsAlpha" id="0:617"/>
+        <ViewModelPropertyNumber name="wordsAlpha" id="0:618"/>
+        <ViewModelPropertyNumber name="hintAlpha" id="0:619"/>
+        <ViewModelPropertyNumber name="titleAlpha" id="0:70"/>
+        <ViewModelPropertyNumber name="goal" id="0:81"/>
+        <ViewModelPropertyNumber name="goalAlpha" id="0:82"/>
+        <ViewModelPropertyNumber name="rewardAlpha" id="0:83"/>
+        <ViewModelPropertyNumber name="rewardSize" id="0:84"/>
+        <ViewModelPropertyNumber name="queueAlpha" id="0:85"/>
+        <ViewModelPropertyNumber name="playAlpha" id="0:71"/>
+        <ViewModelPropertyNumber name="overAlpha" id="0:72"/>
+        <ViewModelPropertyNumber name="timeLeft" id="0:73"/>
+        <ViewModelPropertyNumber name="comboPunch" id="0:75"/>
+        <ViewModelPropertyNumber name="nextSize" id="0:76"/>
+        <ViewModelPropertyNumber name="heroSize" id="0:77"/>
+        <ViewModelPropertyNumber name="statSize" id="0:78"/>
+        <ViewModelPropertyNumber name="labelSize" id="0:79"/>
+        <ViewModelPropertyNumber name="bodySize" id="0:80"/>
+
+        <ViewModelInstance exports="true" name="Default" id="0:39">
+            <ViewModelInstanceString propertyValue="0" viewModelPropertyId="0:41"/>
+            <ViewModelInstanceString propertyValue="0" viewModelPropertyId="0:42"/>
+            <ViewModelInstanceString propertyValue="0" viewModelPropertyId="0:43"/>
+            <ViewModelInstanceString propertyValue="100%" viewModelPropertyId="0:44"/>
+            <ViewModelInstanceString propertyValue="60" viewModelPropertyId="0:45"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:46"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:47"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:48"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:49"/>
+            <ViewModelInstanceString propertyValue="D" viewModelPropertyId="0:50"/>
+            <ViewModelInstanceString propertyValue="0" viewModelPropertyId="0:51"/>
+            <ViewModelInstanceString propertyValue="0" viewModelPropertyId="0:52"/>
+            <ViewModelInstanceString propertyValue="100%" viewModelPropertyId="0:53"/>
+            <ViewModelInstanceString propertyValue="0" viewModelPropertyId="0:54"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:55"/>
+            <ViewModelInstanceString propertyValue="TAB  calm mode" viewModelPropertyId="0:56"/>
+            <ViewModelInstanceString propertyValue="0  sound off" viewModelPropertyId="0:58"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:59"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:60"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:61"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:62"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:63"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:64"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:65"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:600"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:601"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:602"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:603"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:604"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:605"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:606"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:607"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:608"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:609"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:610"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:611"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:612"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:613"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:614"/>
+            <ViewModelInstanceString propertyValue="" viewModelPropertyId="0:615"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:616"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:617"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:618"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:619"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:70"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:81"/>
+            <ViewModelInstanceNumber propertyValue="1" viewModelPropertyId="0:82"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:83"/>
+            <ViewModelInstanceNumber propertyValue="48" viewModelPropertyId="0:84"/>
+            <ViewModelInstanceNumber propertyValue="1" viewModelPropertyId="0:85"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:71"/>
+            <ViewModelInstanceNumber propertyValue="0" viewModelPropertyId="0:72"/>
+            <ViewModelInstanceNumber propertyValue="1" viewModelPropertyId="0:73"/>
+            <ViewModelInstanceNumber propertyValue="1" viewModelPropertyId="0:75"/>
+            <ViewModelInstanceNumber propertyValue="28" viewModelPropertyId="0:76"/>
+            <ViewModelInstanceNumber propertyValue="150" viewModelPropertyId="0:77"/>
+            <ViewModelInstanceNumber propertyValue="27" viewModelPropertyId="0:78"/>
+            <ViewModelInstanceNumber propertyValue="12" viewModelPropertyId="0:79"/>
+            <ViewModelInstanceNumber propertyValue="18" viewModelPropertyId="0:80"/>
+        </ViewModelInstance>
+    </ViewModel>
+
+    <DataConverterOperationValue operationType="multiply" operationValue="0.36" name="Score from hero size" id="0:90"/>
+
+    <FontAsset file="fonts/Baloo2.ttf" name="Baloo2" id="0:30"/>
+
+    <!-- Sounds are found by name in sound.luau. -->
+    <AudioAsset file="sfx/key1.flac" name="key1" id="0:401"/>
+    <AudioAsset file="sfx/key2.flac" name="key2" id="0:402"/>
+    <AudioAsset file="sfx/key3.flac" name="key3" id="0:403"/>
+    <AudioAsset file="sfx/zap.flac" name="zap" id="0:404"/>
+    <AudioAsset file="sfx/crack1.flac" name="crack1" id="0:405"/>
+    <AudioAsset file="sfx/crack2.flac" name="crack2" id="0:406"/>
+    <AudioAsset file="sfx/crack3.flac" name="crack3" id="0:407"/>
+    <AudioAsset file="sfx/note1.flac" name="note1" id="0:411"/>
+    <AudioAsset file="sfx/note2.flac" name="note2" id="0:412"/>
+    <AudioAsset file="sfx/note3.flac" name="note3" id="0:413"/>
+    <AudioAsset file="sfx/note4.flac" name="note4" id="0:414"/>
+    <AudioAsset file="sfx/note5.flac" name="note5" id="0:415"/>
+    <AudioAsset file="sfx/note6.flac" name="note6" id="0:416"/>
+    <AudioAsset file="sfx/note7.flac" name="note7" id="0:417"/>
+    <AudioAsset file="sfx/note8.flac" name="note8" id="0:418"/>
+    <AudioAsset file="sfx/note9.flac" name="note9" id="0:419"/>
+    <AudioAsset file="sfx/note10.flac" name="note10" id="0:420"/>
+    <AudioAsset file="sfx/note11.flac" name="note11" id="0:421"/>
+    <AudioAsset file="sfx/note12.flac" name="note12" id="0:422"/>
+    <AudioAsset file="sfx/note13.flac" name="note13" id="0:423"/>
+    <AudioAsset file="sfx/word1.flac" name="word1" id="0:431"/>
+    <AudioAsset file="sfx/word2.flac" name="word2" id="0:432"/>
+    <AudioAsset file="sfx/word3.flac" name="word3" id="0:433"/>
+    <AudioAsset file="sfx/combo.flac" name="combo" id="0:434"/>
+    <AudioAsset file="sfx/miss.flac" name="miss" id="0:435"/>
+    <AudioAsset file="sfx/broken.flac" name="broken" id="0:436"/>
+    <AudioAsset file="sfx/start.flac" name="start" id="0:437"/>
+    <AudioAsset file="sfx/tick.flac" name="tick" id="0:438"/>
+    <AudioAsset file="sfx/time.flac" name="time" id="0:439"/>
+    <AudioAsset file="sfx/best.flac" name="best" id="0:440"/>
+    <AudioAsset file="sfx/milestone.flac" name="milestone" id="0:441"/>
+    <AudioAsset file="sfx/swell.flac" name="swell" id="0:442"/>
+    <AudioAsset file="sfx/splash.flac" name="splash" id="0:443"/>
+    <AudioAsset file="sfx/lobby.mp3" name="lobby" id="0:444"/>
+
+    <!-- Modules first: require only finds scripts registered above it. -->
+    <ScriptAsset file="words.luau" isModule="true" name="words" id="0:91"/>
+    <ScriptAsset file="packs.luau" isModule="true" name="packs" id="0:89"/>
+    <ScriptAsset file="history.luau" isModule="true" name="history" id="0:88"/>
+    <ScriptAsset file="game.luau" isModule="true" name="game" id="0:92"/>
+    <ScriptAsset file="palette.luau" isModule="true" name="palette" id="0:93"/>
+    <ScriptAsset file="letterforms.luau" isModule="true" name="letterforms" id="0:97"/>
+    <ScriptAsset file="letters.luau" isModule="true" name="letters" id="0:98"/>
+    <ScriptAsset file="keyboard.luau" isModule="true" name="keyboard" id="0:94"/>
+    <ScriptAsset file="fx.luau" isModule="true" name="fx" id="0:95"/>
+    <ScriptAsset file="sound.luau" isModule="true" name="sound" id="0:99"/>
+    <ScriptAsset file="main.luau" name="main" id="0:96"/>
+</Rive>

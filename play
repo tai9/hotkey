@@ -1,0 +1,104 @@
+#!/usr/bin/env python3
+"""Plays HOTKEY and keeps its progress on this computer.
+
+    ./play
+
+A Rive script cannot write files, so this starts the game, hands it the last
+save, and writes down each new one the game prints. The save lives in save/, in
+this folder: delete the game and it goes too. Nothing is sent anywhere.
+"""
+import fcntl
+import os
+import pty
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+import time
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+SAVE = HERE / "save" / "progress.txt"
+MARK = "HOTKEY_SAVE "
+VERSION = "H1|"
+END = "|end"
+COLOUR = re.compile(r"\x1b\[[0-9;]*[A-Za-z]")
+
+
+def whole(text):
+    return text.startswith(VERSION) and text.endswith(END)
+
+
+def last_save():
+    if not SAVE.exists():
+        return "new"
+    text = SAVE.read_text().strip()
+    if whole(text):
+        return text
+    # Not ours to overwrite: put it aside and start afresh.
+    aside = SAVE.with_name(f"unreadable-{int(time.time())}.txt")
+    SAVE.rename(aside)
+    print(f"The save could not be read. It is kept as {aside.name}.")
+    return "new"
+
+
+def write_save(text):
+    # Swapped in whole, so quitting halfway never leaves half a save.
+    fresh = SAVE.with_suffix(".tmp")
+    fresh.write_text(text + "\n")
+    os.replace(fresh, SAVE)
+
+
+def main():
+    rive = shutil.which("rive") or str(Path.home() / ".rive/bin/rive")
+    if not Path(rive).exists():
+        sys.exit("The Rive CLI is not installed.")
+    SAVE.parent.mkdir(exist_ok=True)
+    lock = open(SAVE.parent / ".lock", "w")
+    try:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except BlockingIOError:
+        sys.exit("HOTKEY is already open.")
+
+    with tempfile.TemporaryDirectory(prefix="hotkey-") as folder:
+        # Rive rebuilds when a file changes, and that would restart the round
+        # from the old save. Playing from a copy keeps edits out.
+        game = Path(folder) / "hotkey"
+        shutil.copytree(HERE, game, ignore=shutil.ignore_patterns("build", "save", ".git", "tools"))
+        own = HERE / ".vocabulary/packs.luau"
+        if own.exists():
+            shutil.copy2(own, game / "packs.luau")
+        # A terminal, not a pipe: a pipe would hold lines back until the end.
+        ours, theirs = pty.openpty()
+        child = subprocess.Popen([rive, str(game), f"--data=save={last_save()}", *sys.argv[1:]],
+                                 stdout=theirs, stderr=theirs)
+        os.close(theirs)
+        rest, written = b"", None
+        while True:
+            try:
+                data = os.read(ours, 65536)
+            except KeyboardInterrupt:
+                continue  # The game got it too, and is closing.
+            except OSError:
+                break
+            if not data:
+                break
+            *lines, rest = (rest + data).split(b"\n")
+            for raw in lines:
+                line = COLOUR.sub("", raw.decode(errors="replace")).rstrip()
+                # Printed bare, and again in the log after a time and a place.
+                _, mark, text = line.partition(MARK)
+                if mark and whole(text):
+                    if text != written:
+                        write_save(text)
+                        written = text
+                elif mark:
+                    print("A save came through cut short and was not written.")
+                elif " error" in line:
+                    print(line)
+        return child.wait()
+
+
+if __name__ == "__main__":
+    sys.exit(main())

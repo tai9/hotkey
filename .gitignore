@@ -1,0 +1,5 @@
+build/
+save/
+.DS_Store
+__pycache__/
+.vocabulary/
